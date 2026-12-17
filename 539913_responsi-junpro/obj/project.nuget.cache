@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "5bs7MBodojo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Raditya Azhar\\source\\repos\\539913_responsi-junpro\\539913_responsi-junpro\\539913_responsi-junpro.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Raditya Azhar\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Raditya Azhar\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Raditya Azhar\\.nuget\\packages\\npgsql\\8.0.9\\npgsql.8.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
