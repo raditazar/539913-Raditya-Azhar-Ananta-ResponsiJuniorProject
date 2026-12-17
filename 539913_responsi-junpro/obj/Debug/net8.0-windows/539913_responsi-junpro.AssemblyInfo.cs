@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("539913_responsi-junpro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee4815951b00135c612562511688634407a210fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("539913_responsi-junpro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("539913_responsi-junpro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

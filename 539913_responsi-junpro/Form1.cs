@@ -46,8 +46,8 @@ namespace _539913_responsi_junpro
             {
                 Id = pilihan ?? 0,
                 Nama = txtNama.Text,
-                //Fitur = (int)numFitur.Value,
-                //Bug = (int)numBug.Value,
+                Fitur = (int)numFitur.Value,
+                Bug = (int)numBug.Value,
                 IdProyek = p
             };
         }
@@ -71,14 +71,14 @@ namespace _539913_responsi_junpro
 
         void Muat()
         {
-        //    pilihan = null;
-        //    grid.DataSource = Baca(@"SELECT d.*, p.nama_proyek FROM developer d
-        //JOIN proyek p ON p.id_proyek=d.id_proyek ORDER BY d.id_dev");
-        //    grid.ClearSelection();
-        //    txtNama.Clear();
-        //    numFitur.Value = numBug.Value = 0;
-        //    cbProyek.SelectedIndex = -1;
-        //    lblSkor.Text = "";
+            pilihan = null;
+            grid.DataSource = Baca(@"SELECT d.*, p.nama_proyek FROM developer d
+        JOIN proyek p ON p.id_proyek=d.id_proyek ORDER BY d.id_dev");
+            grid.ClearSelection();
+            txtNama.Clear();
+            numFitur.Value = numBug.Value = 0;
+            cbProyek.SelectedIndex = -1;
+            lblSkor.Text = "";
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -138,27 +138,27 @@ namespace _539913_responsi_junpro
         void Tambah(object? sender, EventArgs e) => Coba(() => {
             var d = Input();
             d.Id = 0;
-            Simpan(@"INSERT INTO developer(nama,kontrak,fitur,bug,id_proyek)
+            Simpan(@"INSERT INTO developer(nama_dev,status_kontrak,fitur_selesai,jumlah_bug,id_proyek)
              VALUES (@n,@k,@f,@b,@p)", d);
             Muat();
         });
 
         void Pilih(object? sender, DataGridViewCellEventArgs e) => Coba(() => {
-            //if (e.RowIndex < 0) return;
-            //var r = grid.Rows[e.RowIndex].Cells;
-            //pilihan = null;
-            //txtNama.Text = (string)r["nama"].Value;
-            //numFitur = (int)r["fitur"].Value;
-            //numBug= (int)r["bug"].Value;
-            //cbProyek.SelectedValue = (int)r["id_proyek"].Value;
-            //pilihan = (int)r["id"].Value;
-            // Tambahkan TampilSkor(Input()); pada langkah 13
+            if (e.RowIndex < 0) return;
+            var r = grid.Rows[e.RowIndex].Cells;
+            pilihan = null;
+            txtNama.Text = (string)r["nama"].Value;
+            numFitur = (int)r["fitur"].Value;
+            numBug = (int)r["bug"].Value;
+            cbProyek.SelectedValue = (int)r["id_proyek"].Value;
+            pilihan = (int)r["id"].Value;
+            Tambahkan TampilSkor(Input()); pada langkah 13
         });
 
         void Ubah(object? sender, EventArgs e) => Coba(() => {
             if (pilihan == null) { MessageBox.Show("Pilih baris"); return; }
-            Simpan(@"UPDATE developer SET nama=@n, kontrak=@k, fitur=@f,
-             bug=@b, id_proyek=@p WHERE id=@id", Input());
+            Simpan(@"UPDATE developer SET nama_dev=@n, status_kontrak=@k, fitur_selesai=@f,
+             jumlah_bug=@b, id_proyek=@p WHERE id_dev=@id", Input());
             Muat();
         });
 
@@ -167,8 +167,8 @@ namespace _539913_responsi_junpro
             if (MessageBox.Show($"Hapus ID {id}?", "Konfirmasi",
                 MessageBoxButtons.YesNo) != DialogResult.Yes) return;
             using var c = Buka();
-            using var cmd = new NpgsqlCommand("DELETE FROM developer WHERE id=@id", c);
-            cmd.Parameters.AddWithValue("id", id);
+            using var cmd = new NpgsqlCommand("DELETE FROM developer WHERE id_dev=@id", c);
+            cmd.Parameters.AddWithValue("id_dev", id);
             if (cmd.ExecuteNonQuery() != 1) MessageBox.Show("Data sudah berubah");
             Muat();
         });

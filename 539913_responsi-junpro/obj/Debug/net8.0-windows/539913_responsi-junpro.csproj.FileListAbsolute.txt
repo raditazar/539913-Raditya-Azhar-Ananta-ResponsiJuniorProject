@@ -19,3 +19,4 @@ C:\Users\Raditya Azhar\source\repos\539913_responsi-junpro\539913_responsi-junpr
 C:\Users\Raditya Azhar\source\repos\539913_responsi-junpro\539913_responsi-junpro\obj\Debug\net8.0-windows\539913_responsi-junpro.pdb
 C:\Users\Raditya Azhar\source\repos\539913_responsi-junpro\539913_responsi-junpro\obj\Debug\net8.0-windows\539913_responsi-junpro.genruntimeconfig.cache
 C:\Users\Raditya Azhar\source\repos\539913_responsi-junpro\539913_responsi-junpro\obj\Debug\net8.0-windows\ref\539913_responsi-junpro.dll
+C:\Users\Raditya Azhar\source\repos\539913_responsi-junpro\539913_responsi-junpro\obj\Debug\net8.0-windows\539913_responsi-junpro.sourcelink.json
